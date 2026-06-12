@@ -44,11 +44,11 @@ Approval-gated jobs:
 - Post tweet replies.
 - Send direct messages.
 - Upload media.
-- Enable monitors.
-- Enable webhooks.
-- Run giveaway draws that choose winners.
+- Enable monitors after showing the monitoring rule or criteria, target account(s) or query, notification destination, timing or cadence, and disable or rollback steps.
+- Enable webhooks after showing the webhook endpoint, expected payload schema, security or verification method, delivery timing, and disable or rollback steps.
+- Run giveaway draws that choose winners after showing eligibility rules, selection method, number of winners, notification or delivery destination, timing, and rollback or redo procedure.
 
-If the user asks for an approval-gated job, first show the exact action, target account or tweet, text or media, timing, and rollback option. Wait for explicit approval before proceeding.
+If the user asks for an approval-gated job, first show the exact action, target, parameters, timing, and rollback option. For posts, replies, DMs, or media uploads, include the target account or tweet and exact text or media. For monitors, webhooks, or giveaway draws, include the required details above. Wait for explicit approval before proceeding.
 
 ## Research Workflow
 
