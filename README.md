@@ -65,6 +65,7 @@ This copies the component into your project's `.claude/` directory and registers
 | [skill-observer](./skills/skill-observer/) | Background observer that watches conversation patterns, detects repeated corrections, and suggests new skills or CLAUDE.md rules for human approval |
 | [content-curator-research](./skills/social-media/content-curator-research/) | Autonomous 3x/day AI intel sweep across HackerNews, GitHub Trending, ArXiv, Google AI Blog, and X — appends structured daily reports to a GitHub repo |
 | [content-curator](./skills/social-media/content-curator/) | Drafts LinkedIn posts and newsletter sections grounded in real signals from the latest intel report, with hook library and reverse-engineer mode |
+| [tweetclaw-social-research](./skills/social-media/tweetclaw-social-research/) | Collects and cites public X/Twitter evidence with TweetClaw for social research, tweet scraper jobs, reply search, follower export, monitors, webhooks, and approval-gated posts |
 
 ---
 

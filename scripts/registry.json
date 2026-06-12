@@ -3,7 +3,8 @@
     "codeassist-guardrails": "skills/codeassist-guardrails",
     "skill-observer": "skills/skill-observer",
     "content-curator": "skills/social-media/content-curator",
-    "content-curator-research": "skills/social-media/content-curator-research"
+    "content-curator-research": "skills/social-media/content-curator-research",
+    "tweetclaw-social-research": "skills/social-media/tweetclaw-social-research"
   },
   "agents": {},
   "plugins": {},
