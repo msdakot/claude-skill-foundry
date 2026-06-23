@@ -6,6 +6,8 @@
     "content-curator-research": "skills/social-media/content-curator-research"
   },
   "agents": {},
-  "plugins": {},
+  "plugins": {
+    "hermes-tweet": "plugins/hermes-tweet"
+  },
   "contexts": {}
 }
