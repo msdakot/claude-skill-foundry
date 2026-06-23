@@ -79,7 +79,9 @@ This copies the component into your project's `.claude/` directory and registers
 
 ## Available plugins
 
-_None yet — [contribute one](#contributing)_
+| Plugin | Description |
+|---|---|
+| [hermes-tweet](./plugins/hermes-tweet/) | Native Hermes Agent X/Twitter plugin with search, reads, and explicit action-gated posting through Xquik |
 
 ---
 
